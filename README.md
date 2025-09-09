@@ -1,4 +1,4 @@
-# prefect-ecs-infra
+# Prefect-ecs-infra
 
 Terraform project to provision AWS infrastructure for running Prefect workflows on ECS Fargate. Includes VPC with public/private subnets, ECS cluster, service discovery, IAM roles for secret access, ECS task and service definitions, and CloudWatch logging for full automation and monitoring of Prefect workers.
 
